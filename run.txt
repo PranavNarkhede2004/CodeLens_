@@ -1,0 +1,37 @@
+2. Start the Backend (FastAPI)
+Open a new terminal window, navigate to the backend folder, activate the virtual environment, and start the server:
+
+powershell
+
+
+cd "d:\Projects\Learn Rag\mern-codebase-qa\backend"
+.\.venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+(Leave this terminal window open running in the background).
+
+3. Start the Frontend (React + Vite)
+Open a second terminal window, navigate to the frontend folder, and start the development server:
+
+powershell
+
+
+cd "d:\Projects\Learn Rag\mern-codebase-qa\frontend"
+npm run dev
+(Leave this terminal window open as well. You can now visit http://localhost:5173 to view the UI).
+
+4. Ingest a Repository (Crucial step!)
+Before the AI can answer any questions, you must feed it a codebase to analyze and store in the ChromaDB vector database. Open a third terminal window and run the ingestion CLI script:
+
+powershell
+
+
+cd "d:\Projects\Learn Rag\mern-codebase-qa"
+backend\.venv\Scripts\python.exe scripts/ingest_repo.py https://github.com/bradtraversy/proshop_mern
+(Note: You can replace the GitHub URL with any public MERN repository of your choice).
+
+Once the script finishes printing "Ingestion complete!", you can head back to your browser at http://localhost:5173 and start asking questions like "Where is auth middleware applied?" or "Which components use useEffect?"
+
+1:01 PM
+
+
+

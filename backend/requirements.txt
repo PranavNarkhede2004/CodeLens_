@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+chromadb
+google-generativeai
+tree-sitter
+tree-sitter-javascript
+tree-sitter-typescript
+gitpython
+python-dotenv
